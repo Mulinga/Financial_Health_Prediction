@@ -55,23 +55,25 @@ The objective is to provide:
 
 ## 📂 Project Structure
 
-Financial-Health-Prediction/
-│
-├── data/
-│ ├── Train.csv
-│ ├── Test.csv
-│ └── SampleSubmission.csv
-│
-├── scripts/
-│ └── run_baseline.py
-│
-├── notebooks/
-│ └── 01_eda_baseline.ipynb
-│
-├── submission_baseline.csv
-├── submission_baseline_probas.csv
-├── requirements.txt
-└── README.md
+
+
+Financial-Health-Prediction/ \
+│ \
+├── data/\
+│ ├── Train.csv\
+│ ├── Test.csv\
+│ └── SampleSubmission.csv\
+│\
+├── scripts/\
+│ └── run_baseline.py\
+│\
+├── notebooks/\
+│ └── 01_eda_baseline.ipynb\
+│\
+├── submission_baseline.csv\
+├── submission_baseline_probas.csv\
+├── requirements.txt\
+└── README.md\
 
 
 ---
