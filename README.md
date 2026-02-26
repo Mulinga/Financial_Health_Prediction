@@ -57,7 +57,7 @@ The objective is to provide:
 
 
 
-Financial-Health-Prediction/ \
+Financial-Health-Prediction \
 │ \
 ├── data/\
 │ ├── Train.csv\
@@ -73,7 +73,7 @@ Financial-Health-Prediction/ \
 ├── submission_baseline.csv\
 ├── submission_baseline_probas.csv\
 ├── requirements.txt\
-└── README.md\
+└── README.md
 
 
 ---
